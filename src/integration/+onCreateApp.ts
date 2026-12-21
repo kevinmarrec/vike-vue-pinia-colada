@@ -17,5 +17,5 @@ export function onCreateApp(pageContext: PageContext) {
     hydrateQueryCache(useQueryCache(pinia), _piniaColadaCache)
   }
 
-  app.use(PiniaColada, config.piniaColadaOptions)
+  app.use(PiniaColada, config.piniaColadaOptions ?? {})
 }

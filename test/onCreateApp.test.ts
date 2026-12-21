@@ -56,7 +56,7 @@ describe('onCreateApp', () => {
     onCreateApp(pageContext)
 
     expect(pageContext.app!.use).toHaveBeenCalledWith(pageContext.pinia)
-    expect(pageContext.app!.use).toHaveBeenCalledWith(PiniaColada, undefined)
+    expect(pageContext.app!.use).toHaveBeenCalledWith(PiniaColada, {})
   })
 
   it('passes piniaColadaOptions to PiniaColada plugin', () => {
